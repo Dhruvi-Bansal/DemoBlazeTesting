@@ -13,6 +13,7 @@ Feature: Add products to shopping cart
     When the user selects the "Phones" category
     And the user selects the "Samsung galaxy s6" product
     And the user clicks Add to Cart
+    And the user navigates back to the home page
     And the user selects the "Laptops" category
     And the user selects the "Sony vaio i5" product
     And the user clicks Add to Cart
@@ -22,6 +23,7 @@ Feature: Add products to shopping cart
     When the user selects the "Phones" category
     And the user selects the "Samsung galaxy s6" product
     And the user clicks Add to Cart
+    And the user navigates back to the home page
     And the user selects the "Monitors" category
     And the user selects the "Apple monitor 24" product
     And the user clicks Add to Cart

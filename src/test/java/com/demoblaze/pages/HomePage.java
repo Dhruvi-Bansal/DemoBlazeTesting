@@ -86,18 +86,20 @@ public class HomePage {
 
     public void clickCategory(String category) {
 
+        By categoryLocator;
+
         switch (category.toLowerCase()) {
 
             case "phones":
-                wait.until(ExpectedConditions.elementToBeClickable(phonesCategory)).click();
+                categoryLocator = phonesCategory;
                 break;
 
             case "laptops":
-                wait.until(ExpectedConditions.elementToBeClickable(laptopsCategory)).click();
+                categoryLocator = laptopsCategory;
                 break;
 
             case "monitors":
-                wait.until(ExpectedConditions.elementToBeClickable(monitorsCategory)).click();
+                categoryLocator = monitorsCategory;
                 break;
 
             default:
@@ -105,8 +107,15 @@ public class HomePage {
                         "Invalid category: " + category);
         }
 
-        wait.until(ExpectedConditions.visibilityOfElementLocated(
-                By.cssSelector("#tbodyid .card")));
+        wait.until(
+                ExpectedConditions.elementToBeClickable(categoryLocator)
+        ).click();
+
+        wait.until(
+                ExpectedConditions.presenceOfAllElementsLocatedBy(
+                        By.cssSelector("#tbodyid .card")
+                )
+        );
     }
 
     public void clickCart() {

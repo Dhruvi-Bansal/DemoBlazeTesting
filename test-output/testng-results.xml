@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="11" passed="9" failed="2" skipped="0">
+<testng-results ignored="0" total="11" passed="11" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-08-19T13:33:25 IST" name="Default suite" finished-at="2026-08-19T13:35:41 IST" duration-ms="136113">
+  <suite started-at="2026-08-19T13:47:25 IST" name="Default suite" finished-at="2026-08-19T13:49:27 IST" duration-ms="121733">
     <groups>
       <group name="cucumber">
-        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.demoblaze.runners.TestRunner@4c178a76]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.demoblaze.runners.TestRunner@7817fd62]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
       </group> <!-- cucumber -->
     </groups>
-    <test started-at="2026-08-19T13:33:25 IST" name="Default test" finished-at="2026-08-19T13:35:41 IST" duration-ms="136113">
+    <test started-at="2026-08-19T13:47:25 IST" name="Default test" finished-at="2026-08-19T13:49:27 IST" duration-ms="121733">
       <class name="com.demoblaze.runners.TestRunner">
-        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.demoblaze.runners.TestRunner@4c178a76]" started-at="2026-08-19T13:33:25 IST" name="setUpClass" finished-at="2026-08-19T13:33:26 IST" duration-ms="789" status="PASS">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.demoblaze.runners.TestRunner@7817fd62]" started-at="2026-08-19T13:47:25 IST" name="setUpClass" finished-at="2026-08-19T13:47:26 IST" duration-ms="687" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@2fdf22f7]]>
+                <![CDATA[org.testng.TestRunner@5d1a859c]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpClass -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.demoblaze.runners.TestRunner@4c178a76]" started-at="2026-08-19T13:33:26 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-08-19T13:33:36 IST" duration-ms="9954" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.demoblaze.runners.TestRunner@7817fd62]" started-at="2026-08-19T13:47:26 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-08-19T13:47:34 IST" duration-ms="8677" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -37,7 +37,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.demoblaze.runners.TestRunner@4c178a76]" started-at="2026-08-19T13:33:36 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-08-19T13:33:53 IST" duration-ms="17352" status="FAIL">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.demoblaze.runners.TestRunner@7817fd62]" started-at="2026-08-19T13:47:34 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-08-19T13:47:45 IST" duration-ms="10909" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -50,36 +50,10 @@
               </value>
             </param>
           </params>
-          <exception class="org.openqa.selenium.TimeoutException">
-            <message>
-              <![CDATA[Expected condition failed: waiting for element found by By.linkText: Laptops to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"link text","selector":"Laptops"}.
-(tried for 10 seconds with 500 milliseconds interval)
-Build info: version: '4.47.0', revision: '9175ed9 9175ed94d83e87cc3abeb7c9fd91367d17849d35'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.140, chrome: {chromedriverVersion: 151.0.7922.138 (41fa8244239..., userDataDir: C:\Users\Dhruvi\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50893}, goog:processID: 24772, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50893/devtoo..., se:cdpVersion: 151.0.7922.140, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 3e25ff79dc38441045a5c9c912a50db8]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element found by By.linkText: Laptops to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"link text","selector":"Laptops"}.
-(tried for 10 seconds with 500 milliseconds interval)
-Build info: version: '4.47.0', revision: '9175ed9 9175ed94d83e87cc3abeb7c9fd91367d17849d35'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.140, chrome: {chromedriverVersion: 151.0.7922.138 (41fa8244239..., userDataDir: C:\Users\Dhruvi\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50893}, goog:processID: 24772, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50893/devtoo..., se:cdpVersion: 151.0.7922.140, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 3e25ff79dc38441045a5c9c912a50db8
-at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
-at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
-at com.demoblaze.pages.HomePage.clickCategory(HomePage.java:38)
-at com.demoblaze.stepdefinitions.CartSteps.the_user_selects_the_category(CartSteps.java:57)
-at ✽.the user selects the "Laptops" category(file:///C:/Users/Dhruvi/Coforge_Testing/Project/DemoBlazeTesting/src/test/resources/features/AddToCart.feature:16)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.TimeoutException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.demoblaze.runners.TestRunner@4c178a76]" started-at="2026-08-19T13:33:53 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-08-19T13:34:11 IST" duration-ms="17803" status="FAIL">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.demoblaze.runners.TestRunner@7817fd62]" started-at="2026-08-19T13:47:45 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-08-19T13:47:57 IST" duration-ms="12129" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -92,36 +66,10 @@ at ✽.the user selects the "Laptops" category(file:///C:/Users/Dhruvi/Coforge_T
               </value>
             </param>
           </params>
-          <exception class="org.openqa.selenium.TimeoutException">
-            <message>
-              <![CDATA[Expected condition failed: waiting for element found by By.linkText: Monitors to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"link text","selector":"Monitors"}.
-(tried for 10 seconds with 500 milliseconds interval)
-Build info: version: '4.47.0', revision: '9175ed9 9175ed94d83e87cc3abeb7c9fd91367d17849d35'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.140, chrome: {chromedriverVersion: 151.0.7922.138 (41fa8244239..., userDataDir: C:\Users\Dhruvi\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62705}, goog:processID: 12804, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62705/devtoo..., se:cdpVersion: 151.0.7922.140, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 6e63ae09c27d7bb230c7b3cade565474]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element found by By.linkText: Monitors to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"link text","selector":"Monitors"}.
-(tried for 10 seconds with 500 milliseconds interval)
-Build info: version: '4.47.0', revision: '9175ed9 9175ed94d83e87cc3abeb7c9fd91367d17849d35'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.12'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.140, chrome: {chromedriverVersion: 151.0.7922.138 (41fa8244239..., userDataDir: C:\Users\Dhruvi\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62705}, goog:processID: 12804, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62705/devtoo..., se:cdpVersion: 151.0.7922.140, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 6e63ae09c27d7bb230c7b3cade565474
-at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:85)
-at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:234)
-at com.demoblaze.pages.HomePage.clickCategory(HomePage.java:42)
-at com.demoblaze.stepdefinitions.CartSteps.the_user_selects_the_category(CartSteps.java:57)
-at ✽.the user selects the "Monitors" category(file:///C:/Users/Dhruvi/Coforge_Testing/Project/DemoBlazeTesting/src/test/resources/features/AddToCart.feature:25)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.TimeoutException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.demoblaze.runners.TestRunner@4c178a76]" started-at="2026-08-19T13:34:11 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-08-19T13:34:18 IST" duration-ms="7561" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.demoblaze.runners.TestRunner@7817fd62]" started-at="2026-08-19T13:47:57 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-08-19T13:48:05 IST" duration-ms="7767" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -137,7 +85,7 @@ at ✽.the user selects the "Monitors" category(file:///C:/Users/Dhruvi/Coforge_
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.demoblaze.runners.TestRunner@4c178a76]" started-at="2026-08-19T13:34:18 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-08-19T13:34:25 IST" duration-ms="7169" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.demoblaze.runners.TestRunner@7817fd62]" started-at="2026-08-19T13:48:05 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-08-19T13:48:13 IST" duration-ms="7406" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -153,7 +101,7 @@ at ✽.the user selects the "Monitors" category(file:///C:/Users/Dhruvi/Coforge_
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.demoblaze.runners.TestRunner@4c178a76]" started-at="2026-08-19T13:34:25 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-08-19T13:34:33 IST" duration-ms="7502" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.demoblaze.runners.TestRunner@7817fd62]" started-at="2026-08-19T13:48:13 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-08-19T13:48:21 IST" duration-ms="8024" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -169,7 +117,7 @@ at ✽.the user selects the "Monitors" category(file:///C:/Users/Dhruvi/Coforge_
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.demoblaze.runners.TestRunner@4c178a76]" started-at="2026-08-19T13:34:33 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-08-19T13:34:57 IST" duration-ms="24530" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.demoblaze.runners.TestRunner@7817fd62]" started-at="2026-08-19T13:48:21 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-08-19T13:48:45 IST" duration-ms="24516" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -185,7 +133,7 @@ at ✽.the user selects the "Monitors" category(file:///C:/Users/Dhruvi/Coforge_
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.demoblaze.runners.TestRunner@4c178a76]" started-at="2026-08-19T13:34:57 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-08-19T13:35:17 IST" duration-ms="19076" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.demoblaze.runners.TestRunner@7817fd62]" started-at="2026-08-19T13:48:45 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-08-19T13:49:04 IST" duration-ms="19071" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -201,7 +149,7 @@ at ✽.the user selects the "Monitors" category(file:///C:/Users/Dhruvi/Coforge_
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.demoblaze.runners.TestRunner@4c178a76]" started-at="2026-08-19T13:35:17 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-08-19T13:35:26 IST" duration-ms="9212" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.demoblaze.runners.TestRunner@7817fd62]" started-at="2026-08-19T13:49:04 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-08-19T13:49:12 IST" duration-ms="8243" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -217,7 +165,7 @@ at ✽.the user selects the "Monitors" category(file:///C:/Users/Dhruvi/Coforge_
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.demoblaze.runners.TestRunner@4c178a76]" started-at="2026-08-19T13:35:26 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-08-19T13:35:33 IST" duration-ms="7640" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.demoblaze.runners.TestRunner@7817fd62]" started-at="2026-08-19T13:49:12 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-08-19T13:49:19 IST" duration-ms="6868" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -233,7 +181,7 @@ at ✽.the user selects the "Monitors" category(file:///C:/Users/Dhruvi/Coforge_
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.demoblaze.runners.TestRunner@4c178a76]" started-at="2026-08-19T13:35:33 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-08-19T13:35:41 IST" duration-ms="7383" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.demoblaze.runners.TestRunner@7817fd62]" started-at="2026-08-19T13:49:19 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-08-19T13:49:27 IST" duration-ms="7305" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -249,7 +197,7 @@ at ✽.the user selects the "Monitors" category(file:///C:/Users/Dhruvi/Coforge_
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.demoblaze.runners.TestRunner@4c178a76]" started-at="2026-08-19T13:35:41 IST" name="tearDownClass" finished-at="2026-08-19T13:35:41 IST" duration-ms="72" status="PASS">
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.demoblaze.runners.TestRunner@7817fd62]" started-at="2026-08-19T13:49:27 IST" name="tearDownClass" finished-at="2026-08-19T13:49:27 IST" duration-ms="64" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDownClass -->

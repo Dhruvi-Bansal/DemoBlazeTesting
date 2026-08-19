@@ -80,6 +80,11 @@ public class CartSteps {
 
         DriverFactory.getDriver().switchTo().alert().accept();
     }
+    @When("the user navigates back to the home page")
+    public void the_user_navigates_back_to_the_home_page() {
+
+        productPage.goBackToHome();
+    }
 
     @Then("the product should be added successfully")
     public void the_product_should_be_added_successfully() {
