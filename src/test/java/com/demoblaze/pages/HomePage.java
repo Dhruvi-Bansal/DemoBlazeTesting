@@ -22,9 +22,67 @@ public class HomePage {
     private By phonesCategory = By.linkText("Phones");
     private By laptopsCategory = By.linkText("Laptops");
     private By monitorsCategory = By.linkText("Monitors");
+    
+    private By homeLink = By.xpath("//a[contains(text(),'Home')]");
+    private By loginLink = By.id("login2");
+    private By signUpLink = By.id("signin2");
 
     // Cart
     private By cartLink = By.id("cartur");
+    
+    public void clickHome() {
+        wait.until(ExpectedConditions.elementToBeClickable(homeLink)).click();
+    }
+
+    public void clickLogin() {
+        wait.until(ExpectedConditions.elementToBeClickable(loginLink)).click();
+    }
+
+    public void clickSignUp() {
+        wait.until(ExpectedConditions.elementToBeClickable(signUpLink)).click();
+    }
+    
+    public boolean isHomeDisplayed() {
+        return wait.until(
+                ExpectedConditions.visibilityOfElementLocated(homeLink)
+        ).isDisplayed();
+    }
+
+    public boolean isCartDisplayed() {
+        return wait.until(
+                ExpectedConditions.visibilityOfElementLocated(cartLink)
+        ).isDisplayed();
+    }
+
+    public boolean isLoginDisplayed() {
+        return wait.until(
+                ExpectedConditions.visibilityOfElementLocated(loginLink)
+        ).isDisplayed();
+    }
+
+    public boolean isSignUpDisplayed() {
+        return wait.until(
+                ExpectedConditions.visibilityOfElementLocated(signUpLink)
+        ).isDisplayed();
+    }
+    
+    public boolean isPhonesCategoryDisplayed() {
+        return wait.until(
+                ExpectedConditions.visibilityOfElementLocated(phonesCategory)
+        ).isDisplayed();
+    }
+
+    public boolean isLaptopsCategoryDisplayed() {
+        return wait.until(
+                ExpectedConditions.visibilityOfElementLocated(laptopsCategory)
+        ).isDisplayed();
+    }
+
+    public boolean isMonitorsCategoryDisplayed() {
+        return wait.until(
+                ExpectedConditions.visibilityOfElementLocated(monitorsCategory)
+        ).isDisplayed();
+    }
 
     public void clickCategory(String category) {
 
