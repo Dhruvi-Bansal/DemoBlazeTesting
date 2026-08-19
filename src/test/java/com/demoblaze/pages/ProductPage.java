@@ -12,11 +12,10 @@ public class ProductPage {
     private WebDriver driver;
     private WebDriverWait wait;
 
-    private By addToCartButton = By.xpath(
-            "//a[contains(text(),'Add to cart')]");
+    private By addToCartButton =
+            By.xpath("//a[contains(text(),'Add to cart')]");
 
     public ProductPage(WebDriver driver) {
-
         this.driver = driver;
         this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
     }
@@ -27,33 +26,45 @@ public class ProductPage {
                 "//a[contains(@class,'hrefch') and normalize-space()='"
                 + productName + "']");
 
-        wait.until(ExpectedConditions.elementToBeClickable(product)).click();
+        for (int i = 0; i < 3; i++) {
 
-        wait.until(ExpectedConditions.visibilityOfElementLocated(
-                addToCartButton));
+            try {
+
+                wait.until(
+                        ExpectedConditions.elementToBeClickable(product)
+                ).click();
+
+                break;
+
+            } catch (org.openqa.selenium.StaleElementReferenceException e) {
+
+                if (i == 2) {
+                    throw e;
+                }
+            }
+        }
+
+        wait.until(
+                ExpectedConditions.visibilityOfElementLocated(
+                        addToCartButton)
+        );
     }
 
     public void addToCart() {
 
-        wait.until(ExpectedConditions.elementToBeClickable(
-                addToCartButton)).click();
+        wait.until(
+                ExpectedConditions.elementToBeClickable(
+                        addToCartButton)
+        ).click();
     }
 
-    public boolean isProductDisplayed(String productName) {
+    public void goBackToHome() {
 
-        By product = By.xpath(
-                "//h2[normalize-space()='"
-                + productName + "']");
+        driver.get("https://www.demoblaze.com/index.html");
 
-        try {
-
-            wait.until(ExpectedConditions.visibilityOfElementLocated(product));
-
-            return true;
-
-        } catch (Exception e) {
-
-            return false;
-        }
+        wait.until(
+                ExpectedConditions.visibilityOfElementLocated(
+                        By.linkText("Phones"))
+        );
     }
 }
