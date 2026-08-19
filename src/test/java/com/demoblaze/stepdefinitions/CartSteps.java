@@ -38,13 +38,18 @@ public class CartSteps {
     @Given("the DemoBlaze home page is opened")
     public void the_demo_blaze_home_page_is_opened() {
 
+        DriverFactory.getDriver().get(
+                "https://www.demoblaze.com/index.html"
+        );
+
         initializePages();
 
         assertTrue(
                 DriverFactory.getDriver()
                         .getTitle()
                         .contains("STORE"),
-                "DemoBlaze home page was not opened");
+                "DemoBlaze home page was not opened"
+        );
     }
 
     // =========================

@@ -11,6 +11,8 @@ import io.cucumber.testng.CucumberOptions;
                 "com.demoblaze.stepdefinitions"
         },
 
+        
+
         plugin = {
                 "pretty",
                 "html:target/cucumber-report.html",
