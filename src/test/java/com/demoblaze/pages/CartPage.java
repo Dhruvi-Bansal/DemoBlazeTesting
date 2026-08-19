@@ -70,6 +70,15 @@ public class CartPage {
 
     public int getNumberOfProducts() {
 
+        wait.until(ExpectedConditions.urlContains("cart.html"));
+
+        try {
+            wait.until(driver ->
+                    driver.findElements(cartRows).size() > 0
+            );
+        } catch (Exception e) {
+        }
+
         return driver.findElements(cartRows).size();
     }
 

@@ -1,6 +1,12 @@
 package com.demoblaze.stepdefinitions;
 
 import static org.testng.Assert.assertTrue;
+
+import java.time.Duration;
+
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
+
 import static org.testng.Assert.assertEquals;
 
 import com.demoblaze.pages.CartPage;
@@ -77,13 +83,17 @@ public class CartSteps {
 
         productPage.addToCart();
 
-        try {
-            Thread.sleep(1000);
-        } catch (InterruptedException e) {
-            Thread.currentThread().interrupt();
-        }
+        WebDriverWait wait = new WebDriverWait(
+                DriverFactory.getDriver(),
+                Duration.ofSeconds(10)
+        );
 
-        DriverFactory.getDriver().switchTo().alert().accept();
+        wait.until(ExpectedConditions.alertIsPresent());
+
+        DriverFactory.getDriver()
+                .switchTo()
+                .alert()
+                .accept();
     }
     @When("the user navigates back to the home page")
     public void the_user_navigates_back_to_the_home_page() {

@@ -123,5 +123,9 @@ public class HomePage {
         wait.until(ExpectedConditions.elementToBeClickable(cartLink)).click();
 
         wait.until(ExpectedConditions.urlContains("cart.html"));
+
+        wait.until(ExpectedConditions.presenceOfElementLocated(
+                By.id("tbodyid")
+        ));
     }
 }

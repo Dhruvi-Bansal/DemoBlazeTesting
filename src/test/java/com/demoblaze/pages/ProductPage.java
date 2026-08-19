@@ -224,14 +224,12 @@ public class ProductPage {
 
     public void goBackToHome() {
 
-        driver.get(
-                "https://www.demoblaze.com/index.html"
-        );
+        driver.findElement(By.xpath("//a[contains(text(),'Home')]")).click();
 
-        wait.until(
-                ExpectedConditions.visibilityOfElementLocated(
-                        By.linkText("Phones")
-                )
-        );
+        wait.until(ExpectedConditions.urlContains("index.html"));
+
+        wait.until(ExpectedConditions.visibilityOfElementLocated(
+                By.linkText("Phones")
+        ));
     }
 }
